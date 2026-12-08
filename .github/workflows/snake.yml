@@ -1,0 +1,29 @@
+name: Contribution Snake
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: vvoidwalker
+          outputs: |
+            dist/snake.svg?palette=github-dark&color_snake=#E1C477&color_dots=#172638,#24506B,#347DA8,#65B5E5,#91D8FF
+
+      - name: Publish snake
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: snake-output
+          publish_dir: ./dist
+          keep_files: true
