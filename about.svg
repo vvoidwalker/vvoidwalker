@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="39" viewBox="0 0 330 39" role="img">
+  <title>01 — About me</title>
+  <rect x="0" y="3" width="330" height="33" rx="5" fill="#132c40"/>
+  <rect x="0" y="3" width="3" height="33" rx="1.5" fill="#dcbe65"/>
+  <text x="13" y="25" fill="#dcbe65" font-family="Consolas, monospace" font-size="14" font-weight="700">01</text>
+  <text x="45" y="25" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#91d8ff">About me</text>
+</svg>
