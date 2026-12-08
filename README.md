@@ -1,6 +1,5 @@
 <p align="center">
-  <img src="./banner.webp" 
-       width="70%">
+  <img src="./banner.gif" width="70%">
 </p>
 
 <p align="center">
