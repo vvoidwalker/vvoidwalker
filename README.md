@@ -34,3 +34,8 @@ A personal training and discipline app focused on tracking progress and building
 <p align="center">
   <sub>Curiosity is a good starting point.</sub>
 </p>
+<h3 align="center">Contribution activity</h3>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vvoidwalker/vvoidwalker/snake-output/snake.svg" width="100%">
+</p>
