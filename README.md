@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Vvoidwalker — a curious cat in the digital void" width="100%">
+  <img src="./banner.webp" alt="Starry Night Over the Rhône" width="100%">
 </p>
 
 <p align="center">
