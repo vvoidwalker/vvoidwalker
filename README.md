@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="./banner.webp" alt="Starry Night Over the Rhône" width="100%">
+  <img src="./banner.webp" 
+       width="70%">
 </p>
 
 <p align="center">
